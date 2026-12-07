@@ -8,7 +8,7 @@ export default function Header() {
         Main Room
       </Link>
       <nav>
-        <Link to="chileculturehouseholidaysroom.netlify.app">Next Room</Link>
+        <Link to="https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Chile.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">Next Room</Link>
       </nav>
     </header>
   );
